@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "tradeeverything",
+	"version": "${version}",
+	"name": "TradeEverything",
+	"description": "This mod allows you to trade anything you want to villagers!",
+	"authors": [
+		"RusticVoid"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/tradeeverything/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.rusticvoid.tradeeverything.TradeEverything"
+		],
+		"fabric-datagen": [
+			"com.rusticvoid.tradeeverything.TradeEverythingDataGenerator"
+		],
+        "client": [
+            "com.rusticvoid.tradeeverything.TradeEverythingClient"
+        ]
+	},
+	"mixins": [
+		"tradeeverything.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
